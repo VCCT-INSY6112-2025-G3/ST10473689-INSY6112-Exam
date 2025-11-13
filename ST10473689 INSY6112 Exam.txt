@@ -1,0 +1,19 @@
+﻿ Q.4.1) use members_ST10473689
+
+Q.4.2) db.members.insertMany([
+    {
+        member_name: "debbie",
+        member_surname: "theart",
+        member_DOB: ISODate("1980-03-17")
+    },
+    {
+        member_name: "thomas",
+        member_surname: "duncan",
+        member_DOB: ISODate("1976-08-12")
+    }
+])
+
+Q.4.3)
+Q.4.4) db.members.find({
+    member_DOB: { $gt: ISODate("1979-08-12") }
+}).pretty()
